@@ -19,9 +19,9 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/webhook"
 	"sigs.k8s.io/controller-runtime/pkg/webhook/admission"
 
-	"github.com/openshift/hypershift/contrib/gomaxprocs-webhook/internal/config"
-	intscheme "github.com/openshift/hypershift/contrib/gomaxprocs-webhook/internal/scheme"
-	"github.com/openshift/hypershift/contrib/gomaxprocs-webhook/internal/webhook/pod"
+	"github.com/hypershift-community/gomaxprocs-webhook/internal/config"
+	intscheme "github.com/hypershift-community/gomaxprocs-webhook/internal/scheme"
+	"github.com/hypershift-community/gomaxprocs-webhook/internal/webhook/pod"
 )
 
 const (

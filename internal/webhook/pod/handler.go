@@ -17,7 +17,7 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/webhook/admission"
 
 	"github.com/go-logr/logr"
-	"github.com/openshift/hypershift/contrib/gomaxprocs-webhook/internal/config"
+	"github.com/hypershift-community/gomaxprocs-webhook/internal/config"
 )
 
 const (

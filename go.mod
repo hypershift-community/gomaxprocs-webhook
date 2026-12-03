@@ -1,4 +1,4 @@
-module github.com/openshift/hypershift/contrib/gomaxprocs-webhook
+module github.com/hypershift-community/gomaxprocs-webhook
 
 go 1.26.0
 

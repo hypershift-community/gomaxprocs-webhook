@@ -18,7 +18,7 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/webhook/admission"
 
 	"github.com/go-logr/logr/testr"
-	intscheme "github.com/openshift/hypershift/contrib/gomaxprocs-webhook/internal/scheme"
+	intscheme "github.com/hypershift-community/gomaxprocs-webhook/internal/scheme"
 )
 
 type staticLoader struct {
